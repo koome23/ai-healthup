@@ -1,4 +1,4 @@
-# Product Requirements Document: Health Dashboard
+# Product Requirements Document: AI HealthUp Dashboard
 
 ## Problem Statement
 
